@@ -1,0 +1,12 @@
+{
+  "watch": ["src"],
+  "ext": "ts tsx",
+  "ignore": [
+    "node_modules",
+    "dist",
+    "build",
+    ".react-email",
+    "out",
+    "test-output"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "composite": false,
+    "jsx": "react-jsx",
+    "skipLibCheck": true,
+    "strict": true,
+    "strictNullChecks": true,
+
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "target": "ES2020",
+
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    "rootDir": "./",
+    "outDir": "dist",
+
+    "noEmit": false
+  },
+
+  "ts-node": {
+    "compilerOptions": {
+      "jsx": "react-jsx",
+      "module": "CommonJS"
+    }
+  },
+
+  "include": ["src/**/*", "server/**/*"],
+  "exclude": ["node_modules", ".react-email", "dist"]
+}
